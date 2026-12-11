@@ -4,6 +4,15 @@
 The old client of the STALKER Online game, publicly available on torrent trackers and other resources.
 Contains only the client part, which works without connecting to the server.
 
+# Trainer (stalker_editor.py)
+
+Requirements:
+**Python 3.8+**
+
+What it does:
+1. Inventory Editor
+2. Player Spawn Editor
+
 ## Launch
 
 1. download the repository.
